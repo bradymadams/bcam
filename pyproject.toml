@@ -2,16 +2,15 @@
 name = "bcam"
 version = "0.0.1"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 dependencies = []
 
-[tool.black]
-target-version = ['py312']
-
 [tool.ruff]
+target-version = 'py314'
+
+[tool.ruff.lint]
 select = ['A', 'ANN', 'ARG', 'B', 'C', 'E', 'ERA', 'F', 'I', 'ICN', 'N', 'RET', 'S', 'SIM', 'T', 'TID', 'UP', 'W']
-ignore = ['ANN002', 'ANN003', 'ANN101', 'ANN102', 'N803', 'N806']
-target-version = 'py312'
+ignore = ['ANN002', 'ANN003', 'N803', 'N806']
 
 [tool.ruff.lint.extend-per-file-ignores]
 # https://github.com/astral-sh/ruff/issues/4368
@@ -29,9 +28,8 @@ pythonpath = ['./']
 
 [dependency-groups]
 dev = [
-    "black>=25.1.0",
     "matplotlib>=3.10.1",
     "pytest>=8.3.5",
-    "ruff>=0.11.5",
+    "ruff>=0.17.0",
 ]
 
